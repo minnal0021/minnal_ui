@@ -1,4 +1,27 @@
-# Minnal UI
+# ⚠️ Minnal UI has moved into minnal
+
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+> The UI is now part of the minnal server, in [`minnal_db_api/ui`](https://github.com/minnal0021/minnal/tree/main/minnal_db_api/ui) of [minnal0021/minnal](https://github.com/minnal0021/minnal).
+
+**You no longer need this repository, Python or a second server.** Start minnal and open the UI at its address:
+
+### 👉 <http://localhost:8080/ui/>
+
+| You want to | Go to |
+|---|---|
+| Use the UI | Start a current [minnal](https://github.com/minnal0021/minnal) server and open `/ui/` |
+| Read its guide | [`minnal_db_api/ui/README.md`](https://github.com/minnal0021/minnal/blob/main/minnal_db_api/ui/README.md) |
+| Use it in a program that embeds minnal | Serve the `minnal_db_api` router. Under `/engine`, for example, the UI is at `/engine/ui/` |
+| Report a problem or change the UI | [minnal's issues](https://github.com/minnal0021/minnal/issues) and pull requests |
+
+The full history of the UI's files moved with them. One thing is different: the UI manages only the server it is opened from, so there is no **API URL** field. To manage another server, open that server's own `/ui/`.
+
+---
+
+# The old, separate Minnal UI
+
+Everything below describes the last version in this repository. It is kept for reference only.
 
 A lightweight, dependency-free web console for [**minnal**](https://github.com/minnal0021/minnal) (மின்னல் — *lightning* in Tamil), the embedded document database written in Rust. It gives you a browser-based interface to manage stores, browse and edit documents, run predicate and semantic queries, and inspect server diagnostics — all backed by minnal's REST API.
 
